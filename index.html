@@ -1,13 +1,45 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="refresh" content="0; url=maquette/index.html">
-  <title>Maquette Healet</title>
-  <link rel="canonical" href="maquette/index.html">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maquette de site vitrine</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <p>Redirection vers la <a href="maquette/index.html">maquette Healet</a>…</p>
+  <div class="row">
+    <div class="col-4"><img src="assets/misc/logo.png" alt="Logo"></div>
+    <div class="col-6"><nav class="categories">
+      <div class="categorie Hotels"><a href="#">Hotels</a><ul><li>Chambres</li><li>Lofts</li><li>Appartements</li></ul></div>
+      <div class="categorie Restaurants"><a href="#">Restaurants</a><ul><li>Gastronomiques</li><li>Fast-foods</li><li>Autres saveurs</li></ul></div>
+      <div class="categorie Services"><a href="#">Services</a><ul><li>Sauna</li><li>Hammam</li><li>Jacuzzi</li></ul></div>
+      <div class="categorie Activites"><a href="#">Activités</a><ul><li>Accrobranche</li><li>Bowling</li><li>Golf privé</li></ul></div>
+      <div class="categorie Plus"><a href="#">Plus</a><ul><li>Baby sitting</li><li>Garde d'animaux</li><li>Ménage</li></ul></div>
+    </nav></div>
+  </div>
+  <div class="video"><iframe width="560" height="315" src="https://www.youtube.com/embed/oWMpZmFyJCQ?controls=0&start=1" title="Vidéo de présentation" allowfullscreen></iframe></div>
+  <div class="center"><p>Services haut de gamme et confort 5 étoiles : notre compagnie est fière de vous accueillir !</p></div>
+  <main class="row marge">
+    <div class="col-3"><article class="card p-3"><h5 class="title">Golf</h5><small class="text-muted">Publié le 10-12-2024</small><img src="assets/misc/golf.jpg" alt="Golf"><div class="card-body"><p>Le golf est ouvert 24h/24h, venez faire le parcours quand vous souhaitez ! Un mini-golf est également disponible...</p><a href="#">Lire plus →</a></div></article></div>
+    <div class="col-3">
+      <article class="card wbord"><div class="card-body"><h5 class="title">Accrobranche</h5><small class="text-muted">Publié le 10-12-2024</small><p>Plusieurs parcours aventures dans les arbres jusqu'à plus de 20 mètres du sol !</p><a href="#">Lire plus →</a></div></article>
+      <article class="card wbord"><div class="card-body"><h5 class="title">Fast Foods</h5><small class="text-muted">Publié le 26-01-2026</small><p>Venez déguster nos Big Burgers et choisissez vous-même les ingrédients.</p><a href="#">Lire plus →</a></div></article>
+    </div>
+    <div class="col-6">
+      <article class="card wbord"><div class="card-body"><h5 class="title">Commentaires</h5><small class="text-muted">Publié le 04-12-2025</small><p>Super expérience, le sauna est très agréable, le cadre est magnifique et les restaurants sont délicieux !</p><a href="#">Lire plus →</a></div></article>
+      <div class="row gallery">
+        <div class="col-4"><img src="assets/misc/accrobranche.jpg" alt="Activité accrobranche"></div><div class="col-4"><img src="assets/misc/accrobranche.jpg" alt="Activité accrobranche"></div><div class="col-4"><img src="assets/misc/accrobranche.jpg" alt="Activité accrobranche"></div><div class="col-4"><img src="assets/misc/accrobranche.jpg" alt="Activité accrobranche"></div><div class="col-4"><img src="assets/misc/accrobranche.jpg" alt="Activité accrobranche"></div><div class="col-4"><img src="assets/misc/accrobranche.jpg" alt="Activité accrobranche"></div>
+      </div>
+    </div>
+  </main>
+  <section class="row marge mt-5">
+    <div class="col-3"><h5>Nous contacter</h5><p>42 route des poneys<br>07007, Jardiland</p><p>+1 234 567 89 01<br>contact@hotels.com<br>support@hotels.com</p></div>
+    <div class="col-3"><h5>Dernier billet</h5><small>15 Sep 2019</small><p><strong>Garde d'animaux</strong></p><p>Nouveau service au sein de notre compagnie, laissez votre toutou une journée pour vous reposer...</p></div>
+    <div class="col-3"><h5>Dernier commentaire</h5><small>01 Mar 2020</small><p><strong>Merci à toute l'équipe</strong></p><p>L'accrobranche est vraiment génial, je le recommande !</p></div>
+    <div class="col-3"><h5>Blablaland</h5><p>Ce texte ne sert à rien mais il est important de le recopier parce que c'est demandé dans le sujet, bon courage ! :)</p></div>
+  </section>
+  <footer><div class="footer-categories"><a href="#">Presse</a><a href="#">Blog</a><a href="#">Nous contacter</a><a href="#">À propos</a></div><p>Copyright © 2014 ABC Compagnie.</p></footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
